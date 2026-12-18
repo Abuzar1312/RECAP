@@ -1,0 +1,22 @@
+# MATLAB / Simulink generated files
+work/
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mexw64
+*.mex*
+
+# MATLAB project files (setupProject creates them on each machine)
+*.prj
+resources/
+
+# Generated model and data
+models/normal_model.slx
+data/normal/*.csv
+scripts/community_types.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
